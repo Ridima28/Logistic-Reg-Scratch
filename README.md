@@ -19,6 +19,8 @@ The prediction is computed using the sigmoid function:
 \hat{y} = \sigma(z) = \frac{1}{1 + e^{-z}}
 ```
 
+where
+
 ```math
 z = XW + b
 ```
