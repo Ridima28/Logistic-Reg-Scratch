@@ -21,9 +21,7 @@ The prediction is computed using the sigmoid function:
 
 where
 
-\[
-z = XW + b
-\]
+\[z = XW + b\]
 
 The model is trained by minimizing the Binary Cross-Entropy (Log Loss).
 
