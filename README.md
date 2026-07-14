@@ -15,13 +15,17 @@ Logistic Regression is a supervised learning algorithm used for **binary classif
 
 The prediction is computed using the sigmoid function:
 
-\[
+```math
 \hat{y} = \sigma(z) = \frac{1}{1 + e^{-z}}
-\]
+```
 
 where
 
 \[z = XW + b\]
+
+
+$$w = (X^T X)^{-1} X^T y$$
+
 
 The model is trained by minimizing the Binary Cross-Entropy (Log Loss).
 
