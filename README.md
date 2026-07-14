@@ -19,12 +19,9 @@ The prediction is computed using the sigmoid function:
 \hat{y} = \sigma(z) = \frac{1}{1 + e^{-z}}
 ```
 
-where
-
-\[z = XW + b\]
-
-
-$$w = (X^T X)^{-1} X^T y$$
+```math
+z = XW + b
+```
 
 
 The model is trained by minimizing the Binary Cross-Entropy (Log Loss).
